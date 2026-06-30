@@ -1,0 +1,26 @@
+# Jupyter notebook checkpoints
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Byte-compiled / optimized / cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Editors / IDEs
+.vscode/
+.idea/
+*.swp
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Large/derived data is kept tracked here so the notebook runs out of the box.
+# Uncomment the line below if you ever want to stop tracking data files:
+# *.csv
